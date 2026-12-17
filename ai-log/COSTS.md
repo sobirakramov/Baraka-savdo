@@ -7,5 +7,6 @@
 
 | Sana | Vosita / model | Faza | Vaqt (soat) | Tokenlar (in / out) | Narx ($) | Izoh |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Claude Code (cloud) / Opus 5.5 | 2 | ~0.5 | unknown | unknown | Research: docs/RESEARCH.md |
 
-**Jami:** 0 soat · 0 token · $0
+**Jami:** ~0.5 soat · unknown token · unknown $
