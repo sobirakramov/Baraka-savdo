@@ -60,3 +60,29 @@ export function unitCodeFor(index: number): string {
   const n = stores.slice(0, index + 1).filter((x) => x.floor === s.floor).length
   return `F${s.floor}-${String(n).padStart(2, '0')}`
 }
+
+// Stage 4: demo site settings and promotions (all made up). Dates are offsets in days from "now" at seed time,
+// so the demo always has running promotions. One expired and one future promotion prove they stay hidden.
+export const siteSettings = {
+  hours: { uz: 'Har kuni 10:00–22:00', ru: 'Ежедневно 10:00–22:00' },
+  address: { uz: "Toshkent sh., Namuna ko'chasi 1 (demo)", ru: 'г. Ташкент, ул. Намуна, 1 (демо)' },
+  phone: '+998 71 000 00 00',
+  instagram: 'https://instagram.com/',
+  telegram: 'baraka_demo',
+  mapUrl: 'https://maps.google.com/?q=Tashkent',
+}
+
+export const promos: { store: string; title: { uz: string; ru: string }; terms: { uz: string; ru: string }; startDays: number; endDays: number; code?: string }[] = [
+  { store: 'Sport Master', title: d2("Sport kiyimga -20%", 'Скидка 20% на спортивную одежду'), terms: d2("Barcha krossovka va sport kiyimlariga.", 'На все кроссовки и спортивную одежду.'), startDays: -3, endDays: 10, code: 'SPORT20' },
+  { store: 'Qahva Time', title: d2("Ikkinchi qahva sovg'a", 'Второй кофе в подарок'), terms: d2("Har kuni 10:00–14:00.", 'Ежедневно 10:00–14:00.'), startDays: -1, endDays: 5 },
+  { store: 'TechZone', title: d2("Telefon g'iloflariga -30%", 'Скидка 30% на чехлы'), terms: d2("Zaxira bilan cheklangan.", 'Пока есть в наличии.'), startDays: 0, endDays: 20 },
+  { store: 'Nafis', title: d2("Yangi kolleksiya", 'Новая коллекция'), terms: d2("Birinchi xaridga -10%.", 'Скидка 10% на первую покупку.'), startDays: -2, endDays: 14, code: 'NAFIS10' },
+  // expired: must NOT show
+  { store: 'Mardona', title: d2("Eski aksiya (tugagan)", 'Старая акция (закончилась)'), terms: d2("Bu ko'rinmasligi kerak.", 'Не должна показываться.'), startDays: -30, endDays: -1 },
+  // not started yet: must NOT show
+  { store: 'Gentleman', title: d2("Kelgusi aksiya (hali boshlanmagan)", 'Будущая акция (ещё не началась)'), terms: d2("Bu ham ko'rinmasligi kerak.", 'Тоже не должна показываться.'), startDays: 7, endDays: 14 },
+]
+
+function d2(uz: string, ru: string) {
+  return { uz, ru }
+}

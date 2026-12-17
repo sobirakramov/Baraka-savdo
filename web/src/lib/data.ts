@@ -47,3 +47,31 @@ export async function getStore(locale: string, slug: string) {
   })
   return res.docs[0] ?? null
 }
+
+// ---- Stage 4: promotions and site settings ----
+import { activePromoWhere } from './promos'
+
+type Loc = 'uz' | 'ru'
+
+/** Running promotions only (startsAt <= now < endsAt). The expiry check lives HERE, in the query: no cron job. */
+export async function getActivePromotions(locale: string, opts: { storeId?: number | string; limit?: number } = {}) {
+  const payload = await getPayload({ config })
+  const where: Where = { and: [...activePromoWhere().and] }
+  if (opts.storeId !== undefined) (where.and as Where[]).push({ store: { equals: opts.storeId } })
+  return (
+    await payload.find({
+      collection: 'promotions',
+      locale: locale as Loc,
+      where,
+      depth: 3, // promo -> store -> unit -> floor
+      sort: 'endsAt', // ending soonest first
+      limit: opts.limit ?? 100,
+      pagination: false,
+    })
+  ).docs
+}
+
+export async function getSiteSettings(locale: string) {
+  const payload = await getPayload({ config })
+  return payload.findGlobal({ slug: 'site-settings', locale: locale as Loc, depth: 2 })
+}

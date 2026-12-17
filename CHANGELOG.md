@@ -17,6 +17,20 @@ Source: <who asked>, <date> (<their words or the reason>)
 Then: git tag -a vX.Y.Z -m "Short description" && git push --tags
 -->
 
+## 2026-12-17 — Home page and promotions (0.4.0)
+Source: Sobir, 2026-12-17 (Stage 4 of docs/STAGES.md)
+
+### Added
+- Home page: banner (image from settings, or optional video link), search box, category chips, running promotions, address, hours, phone, social links and map buttons
+- `promotions` collection (store, title, terms, image, `startsAt`, `endsAt`, optional promo code) and `site-settings` global (hours, address, phone, socials, map link, banners)
+- Promotions page `/[locale]/promotions` and a "Store promotions" block on the store card
+- Expiry is checked in every query (`startsAt <= now < endsAt`), no cron job; the shared rule is in `src/lib/promos.ts`
+- Migration `stage4_promos` (adds tables only) and demo seed: settings, 4 running promotions, 1 expired and 1 future one that must stay hidden
+- Tests: expired and not-yet-started promotions are hidden, boundary times, broken dates, safe map links
+
+### Changed
+- "Promotions" link added to the header; the header menu wraps on narrow phones
+
 ## 2026-12-17 — Interactive floor map (0.3.0)
 Source: Sobir, 2026-12-17 (Stage 3 of docs/STAGES.md)
 

@@ -79,14 +79,14 @@ Jami: **14–20 ish kuni.** Topshiriq muddati 1–2 hafta, shuning uchun pastdag
 ## Stage 4 — Bosh sahifa va aksiyalar · 0.4.0
 **Maqsad:** bosh sahifadan 2–3 bosishda asosiy ma'lumot; aksiyalar bo'limi muddati tugaganda o'zi yopiladi.
 **Vazifalar:**
-- [ ] `settings` (global): ish vaqti, manzil, telefon, ijtimoiy tarmoqlar, banner rasmlari/video
-- [ ] Bosh sahifa: banner, qidiruv maydoni, kategoriyalar, faol aksiyalar, manzil va xarita (Google/Yandex havola)
-- [ ] `promotions` kolleksiyasi: do'kon, sarlavha, shart, rasm, `starts_at`, `ends_at`, ixtiyoriy promokod
-- [ ] Aksiyalar sahifasi va do'kon kartochkasida uning aksiyalari
-- [ ] Muddat tekshiruvi so'rov darajasida (`ends_at > now()`), cron shart emas
+- [x] `settings` (global): ish vaqti, manzil, telefon, ijtimoiy tarmoqlar, banner rasmlari/video
+- [x] Bosh sahifa: banner, qidiruv maydoni, kategoriyalar, faol aksiyalar, manzil va xarita (Google/Yandex havola)
+- [x] `promotions` kolleksiyasi: do'kon, sarlavha, shart, rasm, `starts_at`, `ends_at`, ixtiyoriy promokod
+- [x] Aksiyalar sahifasi va do'kon kartochkasida uning aksiyalari
+- [x] Muddat tekshiruvi so'rov darajasida (`ends_at > now()`), cron shart emas
 **Tayyor deb hisoblanadi:**
-- [ ] Test: muddati o'tgan va hali boshlanmagan aksiya ko'rinmaydi
-- [ ] Mobil Lighthouse bosh sahifa uchun o'lchanib, natija yozib qo'yildi
+- [x] Test: muddati o'tgan va hali boshlanmagan aksiya ko'rinmaydi
+- [x] Mobil Lighthouse bosh sahifa uchun o'lchanib, natija yozib qo'yildi
 - [ ] VERSION = 0.4.0, CHANGELOG, tag
 
 ## Stage 5 — Admin panel: rollar va audit · 0.5.0

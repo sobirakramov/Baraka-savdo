@@ -1,7 +1,32 @@
 {
-  "Home": { "title": "Baraka savdo markazi", "subtitle": "Do'konlarni toping, qavatni va ish vaqtini biling", "cta": "Do'konlar katalogi" },
-  "Lang": { "uz": "O'zbekcha", "ru": "Русский" },
-  "Nav": { "stores": "Do'konlar", "map": "Xarita" },
+  "Home": {
+    "title": "Baraka savdo markazi",
+    "subtitle": "Do'konlarni toping, qavatni va ish vaqtini biling",
+    "cta": "Do'konlar katalogi",
+    "searchPlaceholder": "Do'kon yoki mahsulot qidiring",
+    "search": "Qidirish",
+    "categories": "Kategoriyalar",
+    "promos": "Joriy aksiyalar",
+    "allPromos": "Barcha aksiyalar",
+    "visit": "Bizga keling",
+    "address": "Manzil",
+    "hours": "Ish vaqti",
+    "phone": "Telefon",
+    "openMap": "Xaritada ochish",
+    "mallMap": "Savdo markazi xaritasi",
+    "floorMap": "Qavat xaritasi",
+    "social": "Ijtimoiy tarmoqlar",
+    "noPromos": "Hozircha faol aksiya yo'q."
+  },
+  "Lang": {
+    "uz": "O'zbekcha",
+    "ru": "Русский"
+  },
+  "Nav": {
+    "stores": "Do'konlar",
+    "map": "Xarita",
+    "promotions": "Aksiyalar"
+  },
   "Catalog": {
     "title": "Do'konlar katalogi",
     "searchPlaceholder": "Do'kon yoki mahsulot (masalan: oyoq kiyim)",
@@ -36,5 +61,17 @@
     "highlighted": "Ajratilgan do'konlar: {count}",
     "room": "xona {code}"
   },
-  "Floor": { "title": "{name}", "stores": "Shu qavatdagi do'konlar", "mapSoon": "Interaktiv xarita tez orada qo'shiladi." }
+  "Floor": {
+    "title": "{name}",
+    "stores": "Shu qavatdagi do'konlar",
+    "mapSoon": "Interaktiv xarita tez orada qo'shiladi."
+  },
+  "Promo": {
+    "title": "Aksiyalar",
+    "empty": "Hozircha faol aksiya yo'q. Keyinroq qaytib ko'ring.",
+    "until": "{date} gacha",
+    "code": "Promokod",
+    "inStore": "{store}, {place}",
+    "storePromos": "Do'kon aksiyalari"
+  }
 }

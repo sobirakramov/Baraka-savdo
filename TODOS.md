@@ -1,7 +1,6 @@
 ## Now
-Phase 4 (Build): Stage 1 (0.1.0) skeleti tayyor, Vercel deploy+URL kutilmoqda (docs/handoff/stage-1.md); Stage 2 (0.2.0) katalog lokal tayyor, R2 rasmlar qoldi (stage-2.md).
-Stage 3 (0.3.0): interaktiv xarita (`/map`, 3 demo SVG, filtr, zoom, 16 test) lokal tayyor, commit kutilmoqda (docs/handoff/stage-3.md).
-Keyingi: Sobir ruxsati bilan commit + tag v0.3.0, so'ng Stage 4 (bosh sahifa, aksiyalar).
+Phase 4 (Build): Stage 4 (0.4.0) bosh sahifa va aksiyalar lokal tayyor, commit kutilmoqda (docs/handoff/stage-4.md). Stage 1 deploy+URL va Stage 2 R2 rasmlari hali qolgan.
+Majburiy qism (Stage 1–4) kodi tayyor. Keyingi: Sobir ruxsati bilan commit, tag (v0.3.0, v0.4.0 keyinga qoldirilgan), so'ng deploy.
 
 ## Open
 - [ ] Review docs/PRD.md v0.1 and the ASSUMPTIONs
@@ -17,6 +16,7 @@ Keyingi: Sobir ruxsati bilan commit + tag v0.3.0, so'ng Stage 4 (bosh sahifa, ak
 - [ ] Stage 1: deploy to Vercel, live URL in README
 - [ ] Stage 2: rasmlar R2 ga (hozir lokal disk), do'kon rasmlarini admin orqali yuklash tekshiruvi
 - [ ] Stage 2: `npx payload migrate` ni Neon ga qo'llash, seed ni ishga tushirish
+- [ ] Stage 4: admin orqali haqiqiy banner rasm, manzil, telefon, xarita havolasini kiritish (hozir demo)
 
 ## Phases
 - [ ] 1. Brainstorm: docs/brainstorm/, docs/OPEN_QUESTIONS.md, docs/PRD.md v1
@@ -26,6 +26,7 @@ Keyingi: Sobir ruxsati bilan commit + tag v0.3.0, so'ng Stage 4 (bosh sahifa, ak
 - [ ] 6. Reflect: PORTFOLIO.md, ai-log/PROGRESS.md
 
 ## Done
+- [x] Stage 4: bosh sahifa, aksiyalar (muddati tugasa yashiriladi), sozlamalar, 9 test (0.4.0, lokal)
 - [x] Stage 3: interaktiv qavat xaritasi, 3 demo SVG, kategoriya filtri, testlar (0.3.0, lokal)
 - [x] Choose a project: projects/mall-portal (0.0.0)
 - [x] Choose a project: mall-portal (0.0.0)

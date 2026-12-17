@@ -1,7 +1,8 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { Link } from '@/i18n/navigation'
-import { getStore } from '@/lib/data'
+import { getActivePromotions, getStore } from '@/lib/data'
+import { PromoCard } from '@/components/PromoCard'
 
 export const dynamic = 'force-dynamic'
 
@@ -20,8 +21,10 @@ export default async function StorePage({ params }: { params: Promise<{ locale: 
   const { locale, slug } = await params
   setRequestLocale(locale)
   const t = await getTranslations('Store')
+  const tp = await getTranslations('Promo')
   const s = await getStore(locale, slug)
   if (!s) notFound()
+  const promos = await getActivePromotions(locale, { storeId: s.id })
   const cat = typeof s.category === 'object' ? s.category : null
   const unit = typeof s.unit === 'object' ? s.unit : null
   const floor = unit && typeof unit.floor === 'object' ? unit.floor : null
@@ -44,6 +47,14 @@ export default async function StorePage({ params }: { params: Promise<{ locale: 
         {s.telegram && (<><dt>{t('telegram')}</dt><dd><a href={`https://t.me/${s.telegram}`} rel="noopener noreferrer">@{s.telegram}</a></dd></>)}
       </dl>
       {floor && <Link className="btn" href={`/map?store=${s.slug}`}>{t('showOnMap')}</Link>}
+      {promos.length > 0 && (
+        <section>
+          <h2>{tp('storePromos')}</h2>
+          <ul className="grid">
+            {promos.map((p) => <PromoCard key={p.id} promo={p} locale={locale} showStore={false} />)}
+          </ul>
+        </section>
+      )}
     </main>
   )
 }

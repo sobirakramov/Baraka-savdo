@@ -1,7 +1,7 @@
 // Run: npm run seed   (needs DATABASE_URL). Idempotent and NEVER deletes: it only adds what is missing.
 import { getPayload, type Where } from 'payload'
 import config from '../payload.config'
-import { categories, floors, stores, unitCodeFor } from './demo-data'
+import { categories, floors, promos, siteSettings, stores, unitCodeFor } from './demo-data'
 
 const slugify = (s: string) =>
   s.toLowerCase().replace(/['’ʻ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -59,6 +59,29 @@ async function main() {
     await payload.update({ collection: 'stores', id: store.id, locale: 'ru', data: { description: s.desc.ru } })
     created++
   }
+  // Stage 4: site settings (only if still empty) and demo promotions (added only if missing, never deleted)
+  const current = await payload.findGlobal({ slug: 'site-settings', locale: 'uz', depth: 0 })
+  if (!current.address && !current.phone) {
+    const base = { phone: siteSettings.phone, instagram: siteSettings.instagram, telegram: siteSettings.telegram, mapUrl: siteSettings.mapUrl }
+    await payload.updateGlobal({ slug: 'site-settings', locale: 'uz', data: { ...base, hours: siteSettings.hours.uz, address: siteSettings.address.uz } })
+    await payload.updateGlobal({ slug: 'site-settings', locale: 'ru', data: { hours: siteSettings.hours.ru, address: siteSettings.address.ru } })
+  }
+  let promosCreated = 0
+  for (const p of promos) {
+    const store = await find('stores', { slug: { equals: slugify(p.store) } })
+    if (!store) continue
+    const exists = (await payload.find({ collection: 'promotions', where: { and: [{ store: { equals: store.id } }, { title: { equals: p.title.uz } }] }, locale: 'uz', limit: 1, depth: 0 })).docs[0]
+    if (exists) continue
+    const day = 24 * 3600 * 1000
+    const doc = await payload.create({
+      collection: 'promotions',
+      locale: 'uz',
+      data: { store: store.id, title: p.title.uz, terms: p.terms.uz, startsAt: new Date(Date.now() + p.startDays * day).toISOString(), endsAt: new Date(Date.now() + p.endDays * day).toISOString(), promoCode: p.code },
+    })
+    await payload.update({ collection: 'promotions', id: doc.id, locale: 'ru', data: { title: p.title.ru, terms: p.terms.ru } })
+    promosCreated++
+  }
+  console.log(`Promotions: ${promosCreated} new.`)
   console.log(`Seed done: ${created} new stores (${stores.length} in demo data).`)
   process.exit(0)
 }

@@ -73,6 +73,7 @@ export interface Config {
     categories: Category;
     stores: Store;
     media: Media;
+    promotions: Promotion;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -86,6 +87,7 @@ export interface Config {
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     stores: StoresSelect<false> | StoresSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    promotions: PromotionsSelect<false> | PromotionsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
@@ -95,8 +97,12 @@ export interface Config {
     defaultIDType: number;
   };
   fallbackLocale: ('false' | 'none' | 'null') | false | null | ('uz' | 'ru') | ('uz' | 'ru')[];
-  globals: {};
-  globalsSelect: {};
+  globals: {
+    'site-settings': SiteSetting;
+  };
+  globalsSelect: {
+    'site-settings': SiteSettingsSelect<false> | SiteSettingsSelect<true>;
+  };
   locale: 'uz' | 'ru';
   widgets: {
     collections: CollectionsWidget;
@@ -254,6 +260,31 @@ export interface Media {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "promotions".
+ */
+export interface Promotion {
+  id: number;
+  store: number | Store;
+  title: string;
+  /**
+   * Conditions, e.g. "-20% on all sneakers"
+   */
+  terms?: string | null;
+  image?: (number | null) | Media;
+  startsAt: string;
+  /**
+   * After this moment the promotion disappears from the site by itself
+   */
+  endsAt: string;
+  /**
+   * Optional
+   */
+  promoCode?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-kv".
  */
 export interface PayloadKv {
@@ -299,6 +330,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'media';
         value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'promotions';
+        value: number | Promotion;
       } | null);
   globalSlug?: string | null;
   user: {
@@ -449,6 +484,21 @@ export interface MediaSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "promotions_select".
+ */
+export interface PromotionsSelect<T extends boolean = true> {
+  store?: T;
+  title?: T;
+  terms?: T;
+  image?: T;
+  startsAt?: T;
+  endsAt?: T;
+  promoCode?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-kv_select".
  */
 export interface PayloadKvSelect<T extends boolean = true> {
@@ -486,6 +536,77 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   batch?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-settings".
+ */
+export interface SiteSetting {
+  id: number;
+  /**
+   * e.g. Every day 10:00–22:00
+   */
+  hours?: string | null;
+  address?: string | null;
+  phone?: string | null;
+  /**
+   * Full https link
+   */
+  instagram?: string | null;
+  /**
+   * Username without @
+   */
+  telegram?: string | null;
+  /**
+   * Full https link
+   */
+  facebook?: string | null;
+  /**
+   * Google or Yandex Maps link to the mall (https)
+   */
+  mapUrl?: string | null;
+  /**
+   * Optional: direct https link to an .mp4 (used only if there are no banner images)
+   */
+  bannerVideoUrl?: string | null;
+  banners?:
+    | {
+        image: number | Media;
+        caption?: string | null;
+        /**
+         * Optional: path like /promotions
+         */
+        link?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "site-settings_select".
+ */
+export interface SiteSettingsSelect<T extends boolean = true> {
+  hours?: T;
+  address?: T;
+  phone?: T;
+  instagram?: T;
+  telegram?: T;
+  facebook?: T;
+  mapUrl?: T;
+  bannerVideoUrl?: T;
+  banners?:
+    | T
+    | {
+        image?: T;
+        caption?: T;
+        link?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

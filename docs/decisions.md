@@ -69,3 +69,7 @@ Why: developer approved the Phase 2 recommendation ("hammasiga ha", 2026-12-17).
 Rejected: own admin + Supabase (more code for a 1–2 week deadline, free project pauses after 1 week idle); separate NestJS/Django backend (two deploys, risk of missing the deadline).
 Revisit when: Vercel Hobby fair-use blocks a real commercial launch, or Payload cannot model the tenant moderation flow in Stage 6.
 
+## 2026-12-17 — Promotion expiry is checked inside the query (startsAt <= now < endsAt), not by a cron job or a status field
+Why: a stored "active" flag can be wrong if a job is late; a date filter in the query is always right and needs no scheduler on Vercel Hobby. Verified live: setting `ends_at` to the past dropped the list from 4 to 3 promotions on the next request.
+Rejected: cron that flips a status (extra moving part, can lag); deleting expired promotions (loses history for analytics in Stage 8).
+Revisit when: promotion pages are cached/static (then add revalidation by the nearest `endsAt`), or the list grows so large that the date filter needs a composite index.

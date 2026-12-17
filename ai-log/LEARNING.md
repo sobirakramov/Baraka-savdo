@@ -75,3 +75,12 @@
 - **Muqobil:** Xonani koordinata bilan bazada saqlash (SVG o'zgarsa buziladi); har xonaga alohida onClick (React da 30 ta handler, "delegation" esa bitta).
 - **Tekshiruv savoli:** Do'kon F1-03 dan F2-05 ga ko'chsa, nimani o'zgartiramiz: SVG ni yoki bazani?
 - **Holat:** needs review
+
+## 2026-12-17 — Muddati tugagan aksiya: so'rov ichida tekshirish, cron emas
+- **Faza / stage:** 4 (Build)
+- **Qaror / vaziyat:** Aksiyalar `startsAt <= hozir < endsAt` sharti bilan bazadan olinadi. Muddati o'tgan aksiya o'zi ko'rinmaydi, hech kim "o'chirmaydi".
+- **Nega:** "Faol" belgisini qo'lda yoki cron bilan o'zgartirsak, cron kechiksa eskirgan aksiya ko'rinib qoladi. Vaqt sharti har so'rovda hisoblansa, xato bo'lishi mumkin emas. Aksiya bazada qoladi (keyin statistika uchun kerak).
+- **Muqobil:** Cron + status maydoni (ortiqcha qism, kechikishi mumkin); eskisini o'chirish (tarix yo'qoladi).
+- **Tekshiruv savoli:** Aksiya `endsAt` aynan hozirgi soniyada tugasa, u ko'rinadimi? Nega?
+- **Holat:** needs review
+
