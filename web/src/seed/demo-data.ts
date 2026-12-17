@@ -53,3 +53,10 @@ export const stores: S[] = [
   { name: 'Dilnoza', category: 'ayollar-kiyimi', floor: 3, desc: d("Katta o'lchamdagi kiyimlar.", 'Одежда больших размеров.') },
   { name: 'Mini Mir', category: 'bolalar-kiyimi', floor: 1, desc: d("Chaqaloqlar uchun.", 'Для малышей.') },
 ]
+
+// Unit code of each demo store: F<floor>-<n>, n = order of the store on its floor. Used by the seed and by the map tests.
+export function unitCodeFor(index: number): string {
+  const s = stores[index]
+  const n = stores.slice(0, index + 1).filter((x) => x.floor === s.floor).length
+  return `F${s.floor}-${String(n).padStart(2, '0')}`
+}

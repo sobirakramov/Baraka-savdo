@@ -25,6 +25,7 @@ export default async function LocaleLayout({
               <Link href="/" className="logo">Baraka</Link>
               <nav>
                 <Link href="/stores">{t('stores')}</Link>
+                <Link href="/map">{t('map')}</Link>
                 <LangSwitch />
               </nav>
             </div>

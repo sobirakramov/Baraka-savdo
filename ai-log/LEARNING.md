@@ -67,3 +67,11 @@
 - **Tekshiruv savoli:** Maydon qo'shsak, bazaga yetib borishi uchun qaysi ikki buyruq kerak?
 - **Holat:** needs review
 
+
+## 2026-12-17 — Xarita: SVG `id` = baza kodi, va "bosish" bilan "surish"ni ajratish
+- **Faza / stage:** 4 (Stage 3)
+- **Qaror / vaziyat:** Har xona SVG da `<rect id="F1-03" class="unit">`, bazada esa `units.code = "F1-03"`. Test ikkalasi mos kelishini tekshiradi. Xaritani barmoq bilan surganda tasodifan xona tanlanmasligi uchun bosish joyi pointer-down joyidan 6px dan ko'p farq qilsa, bosish hisoblanmaydi.
+- **Nega:** `id` yagona "kalit": noto'g'ri yoki takror id bo'lsa, odam boshqa do'konni ko'radi. Telefonda surish va bosish bir xil barmoq harakati, shuning uchun ularni ajratish kerak.
+- **Muqobil:** Xonani koordinata bilan bazada saqlash (SVG o'zgarsa buziladi); har xonaga alohida onClick (React da 30 ta handler, "delegation" esa bitta).
+- **Tekshiruv savoli:** Do'kon F1-03 dan F2-05 ga ko'chsa, nimani o'zgartiramiz: SVG ni yoki bazani?
+- **Holat:** needs review

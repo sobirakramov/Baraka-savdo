@@ -43,7 +43,7 @@ export default async function StorePage({ params }: { params: Promise<{ locale: 
         {s.phone && (<><dt>{t('phone')}</dt><dd><a href={`tel:${s.phone.replace(/[^+\d]/g, '')}`}>{s.phone}</a></dd></>)}
         {s.telegram && (<><dt>{t('telegram')}</dt><dd><a href={`https://t.me/${s.telegram}`} rel="noopener noreferrer">@{s.telegram}</a></dd></>)}
       </dl>
-      {floor && <Link className="btn" href={`/floors/${floor.level}?store=${s.slug}`}>{t('showOnMap')}</Link>}
+      {floor && <Link className="btn" href={`/map?store=${s.slug}`}>{t('showOnMap')}</Link>}
     </main>
   )
 }

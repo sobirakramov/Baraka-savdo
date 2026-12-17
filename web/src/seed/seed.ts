@@ -1,7 +1,7 @@
 // Run: npm run seed   (needs DATABASE_URL). Idempotent and NEVER deletes: it only adds what is missing.
 import { getPayload, type Where } from 'payload'
 import config from '../payload.config'
-import { categories, floors, stores } from './demo-data'
+import { categories, floors, stores, unitCodeFor } from './demo-data'
 
 const slugify = (s: string) =>
   s.toLowerCase().replace(/['’ʻ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -33,14 +33,11 @@ async function main() {
     catIds.set(c.slug, doc.id as number)
   }
 
-  const perFloor = new Map<number, number>()
   let created = 0
-  for (const s of stores) {
+  for (const [i, s] of stores.entries()) {
     const slug = slugify(s.name)
     if (await find('stores', { slug: { equals: slug } })) continue
-    const n = (perFloor.get(s.floor) ?? 0) + 1
-    perFloor.set(s.floor, n)
-    const code = `F${s.floor}-${String(n).padStart(2, '0')}`
+    const code = unitCodeFor(i) // same rule as the map tests
     const unit =
       (await find('units', { code: { equals: code } })) ??
       (await payload.create({ collection: 'units', data: { code, floor: floorIds.get(s.floor)! } }))

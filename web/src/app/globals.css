@@ -22,3 +22,26 @@ h1 { font-size:1.5rem; margin:8px 0 12px; }
 .hero { width:100%; height:auto; border-radius:12px; aspect-ratio:16/9; object-fit:cover; background:var(--line); }
 @media (min-width:640px) { .filters { grid-template-columns:2fr 1fr 1fr auto; } .grid { grid-template-columns:repeat(2,1fr); } }
 @media (min-width:900px) { .grid { grid-template-columns:repeat(3,1fr); } }
+
+/* Stage 3: floor map */
+.map-tabs { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0; }
+.map-tabs button, .map-tools button { font:inherit; min-height:44px; min-width:44px; padding:8px 14px; border:1px solid var(--line); border-radius:8px; background:var(--card); cursor:pointer; }
+.map-tabs button[aria-pressed="true"] { background:var(--brand); color:#fff; border-color:var(--brand); }
+.map-box { position:relative; border:1px solid var(--line); border-radius:12px; background:var(--card); overflow:hidden; touch-action:none; }
+.map-box svg { display:block; width:100%; height:auto; }
+.map-tools { position:absolute; right:8px; top:8px; display:flex; flex-direction:column; gap:6px; z-index:2; }
+.map-box .unit { fill:#e8e8df; stroke:#b9b9ae; stroke-width:2; }
+.map-box .unit.occupied { fill:#cfe8e2; cursor:pointer; }
+.map-box .unit.occupied:hover { fill:#a9d6cc; }
+.map-box .unit.dim { fill:#efefe8; }
+.map-box .unit.match { fill:#f5c451; stroke:#8a5a00; }
+.map-box .unit.selected { fill:#ff7a45; stroke:#7a2e00; stroke-width:5; }
+.map-box .unit:focus-visible { outline:none; stroke:#000; stroke-width:6; }
+.map-box text.code { font-size:20px; fill:#4a4a45; }
+.map-box .pin { fill:#c0392b; stroke:#fff; stroke-width:4; pointer-events:none; }
+.map-card { margin-top:12px; padding:14px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+.map-card h2 { margin:0 0 4px; font-size:1.1rem; }
+.map-card .row { display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; }
+.map-card .row button { font:inherit; min-height:44px; padding:8px 14px; border:1px solid var(--line); border-radius:8px; background:var(--card); cursor:pointer; }
+.map-filter { margin:8px 0; }
+.map-filter select { font:inherit; min-height:44px; padding:8px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); max-width:100%; }

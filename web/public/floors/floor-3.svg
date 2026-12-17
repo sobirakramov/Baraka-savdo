@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" role="img" aria-label="Floor 3">
+<rect x="10" y="10" width="980" height="680" rx="14" fill="#f1f1ea" stroke="#c9c9bf" stroke-width="3"/>
+<g id="rooms">
+<rect id="F3-01" class="unit" x="44" y="60" width="176" height="190" rx="6"/>
+<text class="code" x="132" y="155" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-01</text>
+<rect id="F3-02" class="unit" x="228" y="60" width="176" height="190" rx="6"/>
+<text class="code" x="316" y="155" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-02</text>
+<rect id="F3-03" class="unit" x="412" y="60" width="176" height="190" rx="6"/>
+<text class="code" x="500" y="155" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-03</text>
+<rect id="F3-04" class="unit" x="596" y="60" width="176" height="190" rx="6"/>
+<text class="code" x="684" y="155" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-04</text>
+<rect id="F3-05" class="unit" x="780" y="60" width="176" height="190" rx="6"/>
+<text class="code" x="868" y="155" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-05</text>
+<rect id="F3-06" class="unit" x="204" y="280" width="292" height="140" rx="6"/>
+<text class="code" x="350" y="350" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-06</text>
+<rect id="F3-07" class="unit" x="504" y="280" width="292" height="140" rx="6"/>
+<text class="code" x="650" y="350" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-07</text>
+<rect id="F3-08" class="unit" x="44" y="450" width="176" height="190" rx="6"/>
+<text class="code" x="132" y="545" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-08</text>
+<rect id="F3-09" class="unit" x="228" y="450" width="176" height="190" rx="6"/>
+<text class="code" x="316" y="545" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-09</text>
+<rect id="F3-10" class="unit" x="412" y="450" width="176" height="190" rx="6"/>
+<text class="code" x="500" y="545" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-10</text>
+<rect id="F3-11" class="unit" x="596" y="450" width="176" height="190" rx="6"/>
+<text class="code" x="684" y="545" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-11</text>
+<rect id="F3-12" class="unit" x="780" y="450" width="176" height="190" rx="6"/>
+<text class="code" x="868" y="545" text-anchor="middle" dominant-baseline="middle" aria-hidden="true" pointer-events="none">F3-12</text>
+</g>
+</svg>

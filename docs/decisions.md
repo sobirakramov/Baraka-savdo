@@ -11,6 +11,11 @@ Rejected: <alternatives and why not>
 Revisit when: <the condition that would change it>
 -->
 
+## 2026-12-17 — Floor map: generated demo SVGs, rooms found by `id`, zoom via zoomToElement
+Why: Real plans are not available yet, so a script draws 3 demo floors (12/10/12 rooms) whose `id` equals `units.code`; real plans drawn later only need the same id rule, no code change. The SVG is read on the server and inlined (trusted own file), the client paints classes/roles on `.unit` elements, and react-zoom-pan-pinch `zoomToElement` replaces manual `getBBox` math.
+Rejected: image + hotspots (blurry on zoom); MapLibre/SaaS (overkill for one mall, paid).
+Revisit when: the mall provides a real plan, or navigation (route between shops) is requested.
+
 ## 2026-12-17 — Catalog search: normalised `search_text` column, not full-text/Elasticsearch
 Why: 30 stores (a real mall has hundreds). One normalised Latin string per store makes "Обувь", "oyoq kiyim" and "оёқ кийим" match (tested), with no extra service.
 Rejected: Postgres full-text search (needs per-language dictionaries; uz has none), Algolia/Meilisearch (extra paid/hosted service for a small catalogue).

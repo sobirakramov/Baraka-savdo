@@ -1,7 +1,7 @@
 ## Now
-Phase 1 (Brainstorm) for projects/mall-portal: inputs analysed, PRD v0.1 and OPEN_QUESTIONS drafted (2026-12-17). Next: developer reviews PRD and decides languages (OPEN_QUESTIONS #14); MVP scope = full TZ MVP.
-Phase 2 research done ahead of Phase 1 (docs/RESEARCH.md: SVG floor map + Next.js/Payload stack recommended). Phase 3 (planning) in progress: docs/STAGES.md drafted (9 stages, Stages 1–4 are the must-have cut line). Next: confirm the stack in docs/decisions.md, then start Stage 1 (0.1.0).
-Stage 1 (0.1.0): web/ skeleti tayyor (Next+Payload+i18n+health+test+CI), lokal tekshirilgan. Neon tayyor, build migrate qiladi; kutilmoqda: Sobir Vercel deploy + URL. Holat: docs/handoff/stage-1.md. Stage 2 (0.2.0): katalog + do'kon kartochkasi lokal tayyor (qidiruv lotin/kirill, seed 30 do'kon, 360px tekshirilgan). Keyingi: R2 rasmlar, Neon/Vercel, so'ng Stage 3 (xarita). Holat: docs/handoff/stage-2.md.
+Phase 4 (Build): Stage 1 (0.1.0) skeleti tayyor, Vercel deploy+URL kutilmoqda (docs/handoff/stage-1.md); Stage 2 (0.2.0) katalog lokal tayyor, R2 rasmlar qoldi (stage-2.md).
+Stage 3 (0.3.0): interaktiv xarita (`/map`, 3 demo SVG, filtr, zoom, 16 test) lokal tayyor, commit kutilmoqda (docs/handoff/stage-3.md).
+Keyingi: Sobir ruxsati bilan commit + tag v0.3.0, so'ng Stage 4 (bosh sahifa, aksiyalar).
 
 ## Open
 - [ ] Review docs/PRD.md v0.1 and the ASSUMPTIONs
@@ -26,6 +26,7 @@ Stage 1 (0.1.0): web/ skeleti tayyor (Next+Payload+i18n+health+test+CI), lokal t
 - [ ] 6. Reflect: PORTFOLIO.md, ai-log/PROGRESS.md
 
 ## Done
+- [x] Stage 3: interaktiv qavat xaritasi, 3 demo SVG, kategoriya filtri, testlar (0.3.0, lokal)
 - [x] Choose a project: projects/mall-portal (0.0.0)
 - [x] Choose a project: mall-portal (0.0.0)
 - [x] 2. Research: docs/RESEARCH.md (0.0.0)

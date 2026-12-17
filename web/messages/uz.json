@@ -1,7 +1,7 @@
 {
   "Home": { "title": "Baraka savdo markazi", "subtitle": "Do'konlarni toping, qavatni va ish vaqtini biling", "cta": "Do'konlar katalogi" },
   "Lang": { "uz": "O'zbekcha", "ru": "Русский" },
-  "Nav": { "stores": "Do'konlar" },
+  "Nav": { "stores": "Do'konlar", "map": "Xarita" },
   "Catalog": {
     "title": "Do'konlar katalogi",
     "searchPlaceholder": "Do'kon yoki mahsulot (masalan: oyoq kiyim)",
@@ -20,6 +20,21 @@
     "telegram": "Telegram",
     "showOnMap": "Xaritada ko'rish",
     "back": "← Katalogga qaytish"
+  },
+  "Map": {
+    "title": "Qavat xaritasi",
+    "floors": "Qavatlar",
+    "allCategories": "Barcha kategoriyalar",
+    "category": "Kategoriya",
+    "details": "Batafsil",
+    "close": "Yopish",
+    "vacant": "Bo'sh xona",
+    "resetZoom": "Xaritani asl holiga qaytarish",
+    "zoomIn": "Yaqinlashtirish",
+    "zoomOut": "Uzoqlashtirish",
+    "hint": "Do'konni bosing. Xaritani barmoq bilan siljiting va yaqinlashtiring.",
+    "highlighted": "Ajratilgan do'konlar: {count}",
+    "room": "xona {code}"
   },
   "Floor": { "title": "{name}", "stores": "Shu qavatdagi do'konlar", "mapSoon": "Interaktiv xarita tez orada qo'shiladi." }
 }
