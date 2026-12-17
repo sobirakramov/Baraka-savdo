@@ -84,3 +84,10 @@
 - **Tekshiruv savoli:** Aksiya `endsAt` aynan hozirgi soniyada tugasa, u ko'rinadimi? Nega?
 - **Holat:** needs review
 
+## 2026-12-17 — Nega Neon va Vercel (hosting va baza tanlovi)
+- **Faza / stage:** 4 (Stage 1)
+- **Qaror / vaziyat:** Next.js ilovasi Vercel Hobby da, Postgres bazasi Neon da bepul tarifda.
+- **Nega:** Vercel Next.js ni yaratgan kompaniya: GitHub ga push qilsangiz o'zi build qiladi va deploy qiladi, har branch uchun alohida preview URL beradi. Neon oddiy Postgres (Payload shuni qo'llaydi) va Vercel bilan yaxshi ishlaydi: ilova serverless bo'lgani uchun baza ham serverless bo'lgani qulay.
+- **Muqobil:** Supabase (1 hafta faolsiz qolsa pauzaga tushadi, bizga ortiqcha Auth/Storage kerak emas); Render/Railway/VPS (ko'proq sozlash, DevOps ishi); Cloudflare Pages (Next.js+Payload uchun kamroq sinalgan).
+- **Tekshiruv savoli:** Neon bepul bazasi 5 daqiqa ishlatilmasa "uxlaydi": bu saytga qanday ta'sir qiladi?
+- **Holat:** needs review
