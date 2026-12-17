@@ -1,1 +1,25 @@
-{ "Home": { "title": "Baraka savdo markazi", "subtitle": "Tez orada: do'konlar, xarita va aksiyalar" }, "Lang": { "uz": "O'zbekcha", "ru": "Русский" } }
+{
+  "Home": { "title": "Baraka savdo markazi", "subtitle": "Do'konlarni toping, qavatni va ish vaqtini biling", "cta": "Do'konlar katalogi" },
+  "Lang": { "uz": "O'zbekcha", "ru": "Русский" },
+  "Nav": { "stores": "Do'konlar" },
+  "Catalog": {
+    "title": "Do'konlar katalogi",
+    "searchPlaceholder": "Do'kon yoki mahsulot (masalan: oyoq kiyim)",
+    "search": "Qidirish",
+    "allCategories": "Barcha kategoriyalar",
+    "allFloors": "Barcha qavatlar",
+    "found": "Topildi: {count}",
+    "empty": "Hech narsa topilmadi. Boshqa so'z yoki filtrni sinab ko'ring.",
+    "reset": "Filtrni tozalash"
+  },
+  "Store": {
+    "floor": "Qavat",
+    "unit": "Xona",
+    "hours": "Ish vaqti",
+    "phone": "Telefon",
+    "telegram": "Telegram",
+    "showOnMap": "Xaritada ko'rish",
+    "back": "← Katalogga qaytish"
+  },
+  "Floor": { "title": "{name}", "stores": "Shu qavatdagi do'konlar", "mapSoon": "Interaktiv xarita tez orada qo'shiladi." }
+}

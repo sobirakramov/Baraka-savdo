@@ -11,6 +11,16 @@ Rejected: <alternatives and why not>
 Revisit when: <the condition that would change it>
 -->
 
+## 2026-12-17 — Catalog search: normalised `search_text` column, not full-text/Elasticsearch
+Why: 30 stores (a real mall has hundreds). One normalised Latin string per store makes "Обувь", "oyoq kiyim" and "оёқ кийим" match (tested), with no extra service.
+Rejected: Postgres full-text search (needs per-language dictionaries; uz has none), Algolia/Meilisearch (extra paid/hosted service for a small catalogue).
+Revisit when: more than ~2,000 stores or typo-tolerant ("did you mean") search is required.
+
+## 2026-12-17 — Schema changes through migrations (`push: false`), local dev DB is Postgres 16
+Why: Payload's dev auto-push asks interactive questions; in a non-TTY shell it hung silently. Migrations are also what runs on Neon, so dev and production match.
+Rejected: auto push (hangs here, hides schema changes from git).
+Revisit when: never for production; may enable push for throwaway prototypes only.
+
 ## 2026-12-17 — Stack: Next.js + Payload CMS (free tiers)
 Why: Developer accepted the recommendation from the Phase 2 research (docs/RESEARCH.md on the research branch). Next.js gives server rendering for SEO (TZ §6); Payload gives the admin panel, roles and content editing without writing them from scratch.
 Rejected: Other options compared in docs/RESEARCH.md.

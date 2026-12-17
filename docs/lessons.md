@@ -7,3 +7,6 @@ that prevents it next time. Newest first.
 - YYYY-MM-DD — <what happened> → Rule: <what we do from now on>
   e.g. 2026-12-20 — Deploy failed because .env was missing on the server → Rule: every new env var goes into .env.example in the same commit.
 -->
+- 2026-12-17 — `payload run script.ts` exited silently with no output → Rule: use top-level `await main()` in scripts run by `payload run`, and set `push: false` + run `payload migrate` first.
+- 2026-12-17 — Normalising `h`→`x` and `yo`→`o` changes words ("ayollar"→"aollar") → Rule: that is fine only because stored text and the query go through the same function; never compare normalised text with raw text.
+

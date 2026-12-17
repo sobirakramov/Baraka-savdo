@@ -51,3 +51,19 @@
 - **Tekshiruv savoli:** Nega Telegram bot bosqichi xarita bosqichidan keyin keladi?
 - **Holat:** needs review
 
+## 2026-12-17 — Lotin/kirill qidiruv: ikkala tomonni bir xil shaklga keltirish
+- **Faza / stage:** 4 (Stage 2)
+- **Qaror / vaziyat:** Do'kon saqlanganda `searchText` (nom + kategoriya nomlari uz va ru + sinonimlar) lotinga o'giriladi; qidiruv so'rovi ham shu funksiyadan o'tadi.
+- **Nega:** "Обувь" va "oyoq kiyim" bir xil ma'noni bildiradi, lekin harflari boshqa. Transliteratsiya faqat harflarni tenglashtiradi, ma'noni emas, shuning uchun kategoriyaga ikki tilda nom va sinonim so'zlar (keywords) qo'shdik.
+- **Muqobil:** Postgres full-text (o'zbek tili lug'ati yo'q), Algolia/Meilisearch (kichik katalog uchun ortiqcha xizmat).
+- **Tekshiruv savoli:** Nega "oyoq kiyim" so'rovi "Обувь" kategoriyasini topadi, faqat transliteratsiya bilan bo'lmaydimi?
+- **Holat:** needs review
+
+## 2026-12-17 — Migration va "push" farqi (Payload/Drizzle)
+- **Faza / stage:** 4 (Stage 2)
+- **Qaror / vaziyat:** Bazani avtomatik "push" o'rniga migration fayllar (`src/migrations`) bilan o'zgartirdik.
+- **Nega:** Migration git da saqlanadi, har muhitda (lokal, Neon) bir xil tartibda ishlaydi va orqaga qaytarsa bo'ladi. Auto-push esa savol beradi va bu yerda jim qotib qoldi.
+- **Muqobil:** `push: true` — prototip uchun tez, production uchun xavfli.
+- **Tekshiruv savoli:** Maydon qo'shsak, bazaga yetib borishi uchun qaysi ikki buyruq kerak?
+- **Holat:** needs review
+

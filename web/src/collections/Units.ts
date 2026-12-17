@@ -4,6 +4,7 @@ import type { CollectionConfig } from 'payload'
 export const Units: CollectionConfig = {
   slug: 'units',
   admin: { useAsTitle: 'code' },
+  access: { read: () => true },
   fields: [
     { name: 'code', type: 'text', required: true, unique: true },
     { name: 'floor', type: 'relationship', relationTo: 'floors', required: true },

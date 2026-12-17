@@ -1,24 +1,20 @@
-import { useTranslations } from 'next-intl'
-import { setRequestLocale } from 'next-intl/server'
-import { use } from 'react'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { Link } from '@/i18n/navigation'
 import { routing } from '@/i18n/routing'
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }))
 }
 
-export default function HomePage({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = use(params)
+export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params
   setRequestLocale(locale)
-  const t = useTranslations('Home')
-  const l = useTranslations('Lang')
+  const t = await getTranslations('Home')
   return (
-    <main style={{ padding: 24, fontFamily: 'sans-serif' }}>
+    <main>
       <h1>{t('title')}</h1>
       <p>{t('subtitle')}</p>
-      <nav>
-        <a href="/uz">{l('uz')}</a> · <a href="/ru">{l('ru')}</a>
-      </nav>
+      <Link href="/stores" className="btn">{t('cta')}</Link>
     </main>
   )
 }

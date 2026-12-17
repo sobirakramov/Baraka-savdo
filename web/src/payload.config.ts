@@ -10,16 +10,17 @@ import { Floors } from './collections/Floors'
 import { Units } from './collections/Units'
 import { Categories } from './collections/Categories'
 import { Stores } from './collections/Stores'
+import { Media } from './collections/Media'
 
 const dirname = path.dirname(fileURLToPath(import.meta.url))
 
 export default buildConfig({
   admin: { user: Users.slug, importMap: { baseDir: path.resolve(dirname) } },
-  collections: [Users, Floors, Units, Categories, Stores],
+  collections: [Users, Floors, Units, Categories, Stores, Media],
   localization: { locales: ['uz', 'ru'], defaultLocale: 'uz', fallback: true },
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
-  db: postgresAdapter({ pool: { connectionString: process.env.DATABASE_URL || '' } }),
+  db: postgresAdapter({ pool: { connectionString: process.env.DATABASE_URL || '' }, push: false, migrationDir: path.resolve(dirname, 'migrations') }),
   sharp,
 })
