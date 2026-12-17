@@ -1,4 +1,7 @@
+import { notFound } from 'next/navigation'
+import { hasLocale } from 'next-intl'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { routing } from '@/i18n/routing'
 import { Link } from '@/i18n/navigation'
 import { getActivePromotions, getCategories, getSiteSettings } from '@/lib/data'
 import { safeUrl } from '@/lib/promos'
@@ -8,6 +11,8 @@ export const dynamic = 'force-dynamic' // active promotions change with time
 
 export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
+  // Check the locale before any database query: a bad URL such as /favicon.ico must not reach the DB.
+  if (!hasLocale(routing.locales, locale)) notFound()
   setRequestLocale(locale)
   const t = await getTranslations('Home')
   const [settings, categories, promos] = await Promise.all([

@@ -1,6 +1,5 @@
 ## Now
-Phase 4 (Build): Stage 4 (0.4.0) bosh sahifa va aksiyalar lokal tayyor, commit kutilmoqda (docs/handoff/stage-4.md). Stage 1 deploy+URL va Stage 2 R2 rasmlari hali qolgan.
-Majburiy qism (Stage 1–4) kodi tayyor. Keyingi: Sobir ruxsati bilan commit, tag (v0.3.0, v0.4.0 keyinga qoldirilgan), so'ng deploy.
+Favicon xatosi tuzatildi (branch claude/fix-favicon-locale, commit kutilmoqda): /favicon.ico endi 204 qaytaradi, bosh sahifa noto'g'ri locale bilan DB so'ramaydi. Testlar 24/24, build o'tdi. Keyingi: Sobir ruxsati bilan commit/push, so'ng Stage 4 commit va deploy.
 
 ## Open
 - [ ] Review docs/PRD.md v0.1 and the ASSUMPTIONs

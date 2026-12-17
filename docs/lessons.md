@@ -12,3 +12,4 @@ that prevents it next time. Newest first.
 - 2026-12-17 — A drag on the map fired a click and selected a random room → Rule: on pan/zoom surfaces compare pointer-down and click positions and ignore clicks that moved more than ~6px.
 - 2026-12-17 — Normalising `h`→`x` and `yo`→`o` changes words ("ayollar"→"aollar") → Rule: that is fine only because stored text and the query go through the same function; never compare normalised text with raw text.
 
+- 2026-12-17 — Browser's automatic `/favicon.ico` request fell into the `[locale]` segment; the home page queried the DB with locale "favicon.ico" before the layout's notFound took effect → Rule: add a static `app/favicon.ico/route.ts` and check `hasLocale` before any data fetch in locale pages.
