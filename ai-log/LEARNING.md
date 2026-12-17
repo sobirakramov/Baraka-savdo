@@ -13,3 +13,12 @@
 - **Tekshiruv savoli:** ...
 - **Holat:** needs review | understood
 -->
+
+## 2026-12-17 — Vertikal bosqichlar (vertical slices) va "kesish chizig'i"
+- **Faza / stage:** Faza 3, `docs/STAGES.md`
+- **Qaror / vaziyat:** MVP 9 bosqichga bo'lindi; har bosqich deploy qilingan, ishlaydigan versiya bilan tugaydi.
+- **Nega:** qatlam bo'yicha qurilsa (avval butun baza, keyin butun API, keyin UI), oxirigacha ko'rsatadigan narsa bo'lmaydi. Vertikal bosqichda har safar foydalanuvchi bosib ko'radigan funksiya qo'shiladi va muddat tugasa ham oxirgi tag topshirsa bo'ladigan sayt.
+- **Muqobil:** qatlam bo'yicha qurish — katta jamoada, API shartnomasi oldindan aniq bo'lsa qulay.
+- **Tekshiruv savoli:** Nega Telegram bot bosqichi xarita bosqichidan keyin keladi?
+- **Holat:** needs review
+
