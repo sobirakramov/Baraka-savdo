@@ -1,5 +1,5 @@
 ## Now
-Phase 0: the template is forked, nothing started yet. Next step: choose a project in projects/ and start Phase 1 (brainstorm) with the AI.
+Stage 1 (0.1.0) boshlandi, branch claude/project-thread-0w0ofk. Kod hali yo'q; holat docs/handoff/stage-1.md da. Keyingi: web/ ga Next.js+Payload o'rnatish.
 
 ## Open
 - [ ] Choose a project (projects/SUGGESTED_PROJECTS.md)
