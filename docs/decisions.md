@@ -11,6 +11,11 @@ Rejected: <alternatives and why not>
 Revisit when: <the condition that would change it>
 -->
 
+## 2026-12-18 — Media storage: Vercel Blob instead of Cloudflare R2 (supersedes the R2 part of the 2026-12-17 stack entry)
+Why: Vercel serverless has no persistent disk, so uploaded images must live elsewhere. Vercel Blob has an official Payload plugin (`@payloadcms/storage-vercel-blob`), is set up in the same Vercel project with one token (`BLOB_READ_WRITE_TOKEN`) and a free Hobby tier, and needs no separate account or card. R2 would need a Cloudflare account, bucket, S3 keys and a public domain.
+Rejected: Cloudflare R2 (more setup, extra account; the original plan); local disk (files vanish on Vercel).
+Revisit when: the Blob free quota is hit or media must be served from our own domain/CDN; then move to R2 via the S3 plugin.
+
 ## 2026-12-17 — Floor map: generated demo SVGs, rooms found by `id`, zoom via zoomToElement
 Why: Real plans are not available yet, so a script draws 3 demo floors (12/10/12 rooms) whose `id` equals `units.code`; real plans drawn later only need the same id rule, no code change. The SVG is read on the server and inlined (trusted own file), the client paints classes/roles on `.unit` elements, and react-zoom-pan-pinch `zoomToElement` replaces manual `getBBox` math.
 Rejected: image + hotspots (blurry on zoom); MapLibre/SaaS (overkill for one mall, paid).

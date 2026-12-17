@@ -1,6 +1,6 @@
 import type { CollectionConfig } from 'payload'
 
-// Local disk for now; Stage 1 plan says Cloudflare R2 (set up with the deploy, see docs/handoff/stage-2.md).
+// Files: local disk in dev; Vercel Blob in production (plugin in payload.config.ts, see docs/decisions.md).
 export const Media: CollectionConfig = {
   slug: 'media',
   access: { read: () => true },
