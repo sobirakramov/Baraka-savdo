@@ -1,9 +1,11 @@
 ## Now
-Phase 0: the template is forked, nothing started yet. Next step: choose a project in projects/ and start Phase 1 (brainstorm) with the AI.
+Phase 1 (Brainstorm) for projects/mall-portal: inputs analysed, PRD v0.1 and OPEN_QUESTIONS drafted (2026-12-17).
+Next: developer reviews PRD, decides languages (OPEN_QUESTIONS #14); MVP scope = full TZ MVP, then Phase 2 (Research).
 
 ## Open
-- [ ] Choose a project (projects/SUGGESTED_PROJECTS.md)
-- [ ] Phase 1: brainstorm with AI (guide/01-brainstorm.md)
+- [ ] Review docs/PRD.md v0.1 and the ASSUMPTIONs
+- [ ] Decide languages (OPEN_QUESTIONS #14)
+- [ ] Finish Phase 1: more brainstorm on users and scope, then start Phase 2 (Research)
 
 ## Phases
 - [ ] 1. Brainstorm: docs/brainstorm/, docs/OPEN_QUESTIONS.md, docs/PRD.md v1
@@ -14,4 +16,5 @@ Phase 0: the template is forked, nothing started yet. Next step: choose a projec
 - [ ] 6. Reflect: PORTFOLIO.md, ai-log/PROGRESS.md
 
 ## Done
+- [x] Choose a project: projects/mall-portal (0.0.0)
 - [x] Fork the template (0.0.0)

@@ -7,5 +7,6 @@
 
 | Sana | Vosita / model | Faza | Vaqt (soat) | Tokenlar (in / out) | Narx ($) | Izoh |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Claude Code (claude.ai project thread) / Claude Opus 5.5 | 1 | ~0.2 | unknown | unknown | Faza 1: brainstorm/01, PRD v0.1, OPEN_QUESTIONS (16) |
 
-**Jami:** 0 soat · 0 token · $0
+**Jami:** ~0.2 soat · tokenlar unknown · $ unknown
