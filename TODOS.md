@@ -10,6 +10,7 @@ Project chosen: mall-portal. Phase 2 research done ahead of Phase 1 (docs/RESEAR
 Next step: finish Phase 1 (brainstorm notes, OPEN_QUESTIONS, PRD v1), then Phase 3 planning.
 Phase 3 (planning) in progress: docs/STAGES.md drafted (9 stages, Stages 1–4 are the must-have cut line). Phase 1 and 2 docs are on separate branches, not merged yet.
 Next: confirm the stack in docs/decisions.md, then start Stage 1 (0.1.0).
+Stage 1 (0.1.0) boshlandi, branch claude/project-thread-0w0ofk. Kod hali yo'q; holat docs/handoff/stage-1.md da. Keyingi: web/ ga Next.js+Payload o'rnatish.
 
 ## Open
 - [ ] Phase 1: brainstorm with AI (guide/01-brainstorm.md)
