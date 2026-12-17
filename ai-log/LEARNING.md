@@ -21,3 +21,27 @@
 - **Muqobil:** Hamma narsani bitta ro'yxatga yozish tezroq, lekin keyin qaysi biri buyurtmachiniki, qaysi biri bizniki ekanini ajratib bo'lmaydi.
 - **Tekshiruv savoli:** 2-ovozli xabardagi "to'lov moslashgan bo'lishi kerak" gapini nega talab emas, ASSUMPTION deb yozdik?
 - **Holat:** needs review
+## 2026-12-17 — SVG xarita: polygonni do'konga emas, xonaga (unit) bog'lash
+- **Faza / stage:** 2 (research)
+- **Qaror / vaziyat:** Interaktiv xarita uchun inline SVG + pan/zoom kutubxonasi tavsiya qilindi. Har bir polygon `unit` (xona) ga, `unit` esa do'konga bog'lanadi.
+- **Nega:** SVG vektor: har qanday ekranda tiniq, har bir xona DOM elementi, shuning uchun bosish va CSS bilan bo'yash oson. Do'kon ko'chsa SVG ni qayta chizish shart emas, faqat bazada bog'lanish o'zgaradi.
+- **Muqobil:** Rasm + hotspot (oson, lekin zoomda xira); Canvas/MapLibre (yo'l ko'rsatish kerak bo'lsa); Mappedin kabi SaaS (tez, lekin pullik va vendor lock-in).
+- **Tekshiruv savoli:** Do'kon 2-qavatdan 3-qavatga ko'chsa, bizning modelda nima o'zgaradi?
+- **Holat:** needs review
+
+## 2026-12-17 — Telegram Mini App initData ni serverda tekshirish
+- **Faza / stage:** 2 (research)
+- **Qaror / vaziyat:** Mini App ichidan kelgan foydalanuvchi ma'lumotiga faqat server HMAC imzosini tekshirgandan keyin ishoniladi.
+- **Nega:** Brauzerdan kelgan har qanday ma'lumotni soxtalashtirish mumkin. Imzo bot tokeni bilan hisoblanadi, token esa faqat serverda (.env) turadi.
+- **Muqobil:** Klientdagi `initDataUnsafe` ga ishonish — xavfli, ijarachi boshqa do'konni tahrirlay oladi.
+- **Tekshiruv savoli:** Nega bot tokeni hech qachon `NEXT_PUBLIC_` o'zgaruvchiga qo'yilmaydi?
+- **Holat:** needs review
+
+## 2026-12-17 — Research qanday qilinadi: manba ishonchliligi
+- **Faza / stage:** 2 (research)
+- **Qaror / vaziyat:** Narx va limitlar faqat rasmiy hujjatdan (vendor docs, npm registry) olindi; vendor yozgan taqqoslash sahifasi (ExpoFP) ehtiyotkorlik bilan belgilandi.
+- **Nega:** Narxlar har oy o'zgaradi va AI xotirasi eskirgan bo'lishi mumkin. Vendor o'z mahsulotini maqtaydi.
+- **Muqobil:** Blog maqolalar — tez, lekin ko'pincha eskirgan.
+- **Tekshiruv savoli:** Supabase bepul loyihasi qachon pauzaga tushadi va bu demo sayt uchun nega muhim?
+- **Holat:** needs review
+

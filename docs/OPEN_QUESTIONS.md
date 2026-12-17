@@ -28,3 +28,8 @@
 | 16 | Shaxsiy ma'lumotlar: telefon/Telegram ID qancha saqlanadi, maxfiylik siyosati kimdan? | buyurtmachi | Xaridordan hech qanday shaxsiy ma'lumot yig'ilmaydi (ro'yxatdan o'tish yo'q) | O'zbekiston qonunchiligi, TZ §7 | ochiq | |
 | 17 | Saytdan asosan kim foydalanadi: xaridor yoki do'kon egasi? | **dasturchi** | — | Dizayn va bosqichlar ustuvorligi | hal qilindi (2026-12-17) | Asosiy foydalanuvchi — xaridor. decisions.md |
 | 18 | Demo savdo markazi nomi? | **dasturchi** | "Baraka" | Brending, matnlar | hal qilindi (2026-12-17) | "Baraka" qoladi |
+| 1 | Haqiqiy qavat rejalari (DWG/PDF), qavatlar va do'konlar soni | buyurtmachi | Demo uchun o'ylab topilgan 2–3 qavatli reja va 10–15 do'kon chiziladi | Xarita SVG si shu rejadan chiziladi | ochiq | |
+| 2 | Qaysi lotin alifbosi: 1995 yoki yangi 2026 lotin? | buyurtmachi | Qidiruv uchala yozuvni (1995 lotin, 2026 lotin, kirill) bitta normal shaklga o'giradi | Qidiruv va matnlar shu alifboda yoziladi | ochiq | |
+| 3 | Yo'l ko'rsatish (A→B, "Siz shu yerdasiz") MVP ga kiradimi? | buyurtmachi | Yo'q: TZ bo'yicha bu 2-bosqich (QR). MVP da faqat do'konni ajratib ko'rsatish | Kerak bo'lsa SVG o'rniga routing qila oladigan yondashuv yoki SaaS kerak | ochiq | |
+| 4 | Stack: Payload CMS (1-variant) yoki o'z admin paneli (2-variant)? | dasturchi | RESEARCH.md da 1-variant tavsiya qilingan | Admin panel qancha qo'lda yozilishini belgilaydi | ochiq | |
+| 5 | Haqiqiy loyiha uchun hosting budjeti (Vercel Hobby tijorat uchun mos emasligi mumkin) | buyurtmachi | Portfolio uchun bepul limitlar (Vercel Hobby, Neon, R2) | Ishga tushirishda oylik xarajat | ochiq | |

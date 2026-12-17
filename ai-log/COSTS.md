@@ -10,3 +10,6 @@
 | 2026-12-17 | Claude Code (claude.ai project thread) / Claude Opus 5.5 | 1 | ~0.2 | unknown | unknown | Faza 1: brainstorm/01, PRD v0.1, OPEN_QUESTIONS (16) |
 
 **Jami:** ~0.2 soat · tokenlar unknown · $ unknown
+| 2026-12-17 | Claude Code (cloud) / Opus 5.5 | 2 | ~0.5 | unknown | unknown | Research: docs/RESEARCH.md |
+
+**Jami:** ~0.5 soat · unknown token · unknown $
