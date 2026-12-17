@@ -1,7 +1,7 @@
 ## Now
 Phase 1 (Brainstorm) for projects/mall-portal: inputs analysed, PRD v0.1 and OPEN_QUESTIONS drafted (2026-12-17). Next: developer reviews PRD and decides languages (OPEN_QUESTIONS #14); MVP scope = full TZ MVP.
 Phase 2 research done ahead of Phase 1 (docs/RESEARCH.md: SVG floor map + Next.js/Payload stack recommended). Phase 3 (planning) in progress: docs/STAGES.md drafted (9 stages, Stages 1–4 are the must-have cut line). Next: confirm the stack in docs/decisions.md, then start Stage 1 (0.1.0).
-Stage 1 (0.1.0) boshlandi, branch claude/project-thread-0w0ofk. Kod hali yo'q; holat docs/handoff/stage-1.md da. Keyingi: web/ ga Next.js+Payload o'rnatish.
+Stage 1 (0.1.0): web/ skeleti tayyor (Next+Payload+i18n+health+test+CI), lokal tekshirilgan. Keyingi: Neon+Vercel akkauntlari, migration, deploy. Holat: docs/handoff/stage-1.md.
 
 ## Open
 - [ ] Review docs/PRD.md v0.1 and the ASSUMPTIONs

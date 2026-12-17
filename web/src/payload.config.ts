@@ -1,0 +1,25 @@
+import path from 'path'
+import { fileURLToPath } from 'url'
+import { buildConfig } from 'payload'
+import { postgresAdapter } from '@payloadcms/db-postgres'
+import { lexicalEditor } from '@payloadcms/richtext-lexical'
+import sharp from 'sharp'
+
+import { Users } from './collections/Users'
+import { Floors } from './collections/Floors'
+import { Units } from './collections/Units'
+import { Categories } from './collections/Categories'
+import { Stores } from './collections/Stores'
+
+const dirname = path.dirname(fileURLToPath(import.meta.url))
+
+export default buildConfig({
+  admin: { user: Users.slug, importMap: { baseDir: path.resolve(dirname) } },
+  collections: [Users, Floors, Units, Categories, Stores],
+  localization: { locales: ['uz', 'ru'], defaultLocale: 'uz', fallback: true },
+  editor: lexicalEditor(),
+  secret: process.env.PAYLOAD_SECRET || '',
+  typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },
+  db: postgresAdapter({ pool: { connectionString: process.env.DATABASE_URL || '' } }),
+  sharp,
+})
