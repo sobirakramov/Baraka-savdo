@@ -11,6 +11,21 @@ Rejected: <alternatives and why not>
 Revisit when: <the condition that would change it>
 -->
 
+## 2026-12-17 — Stack: Next.js + Payload CMS (free tiers)
+Why: Developer accepted the recommendation from the Phase 2 research (docs/RESEARCH.md on the research branch). Next.js gives server rendering for SEO (TZ §6); Payload gives the admin panel, roles and content editing without writing them from scratch.
+Rejected: Other options compared in docs/RESEARCH.md.
+Revisit when: Payload cannot cover tenant moderation or audit needs, or free hosting limits are hit.
+
+## 2026-12-17 — UI in Uzbek (Latin) and Russian; Cyrillic Uzbek supported only in search
+Why: Developer decision (OPEN_QUESTIONS #14). TZ §6 asks for Latin+Cyrillic search and Russian; a full Cyrillic UI adds a third translation set for little gain.
+Rejected: Full Cyrillic UI; Uzbek only.
+Revisit when: The stakeholder asks for a Cyrillic interface.
+
+## 2026-12-17 — Primary user is the shopper; demo mall name is "Baraka"
+Why: Developer decision (OPEN_QUESTIONS #17, #18). Voice messages focus on helping visitors find stores; tenant and admin tools serve that goal.
+Rejected: Tenant-first design.
+Revisit when: The stakeholder says tenant self-service is the main goal.
+
 ## 2026-12-17 — Treat "to'lov moslashgan" (voice message 2) as "fully responsive", not online payment
 Why: The sentence lists phone, tablet and computer right before it; the TZ puts payments (Click/Payme) in stage 3 only. Auto-transcription likely misheard "to'liq". Marked ASSUMPTION A2 in PRD, OPEN_QUESTIONS #7.
 Rejected: Adding online payment to MVP — contradicts TZ §9 and adds legal/technical checks.

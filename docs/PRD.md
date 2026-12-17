@@ -4,7 +4,7 @@
 > Stakeholder hal qilishi kerak bo'lgan savollar → `OPEN_QUESTIONS.md`. Taxminlar **ASSUMPTION** deb belgilanadi.
 
 - **Versiya:** 0.1 · **Sana:** 2026-12-17 · **Holat:** draft (Faza 1)
-- **Loyiha:** "Baraka" savdo markazi onlayn portali (nom o'ylab topilgan, haqiqiy nom yashirilgan)
+- **Loyiha:** "Baraka" savdo markazi onlayn portali (nom o'ylab topilgan, haqiqiy nom yashirilgan; dasturchi tasdiqladi 2026-12-17)
 - **Manbalar:** 3 ta ovozli xabar (`projects/mall-portal/inputs/transcripts/`), TZ v1.0 (`.../tz/TZ_UZ_RU.md`),
   tahlil: `docs/brainstorm/01-buyurtmachi-materiallari.md`
 
@@ -36,6 +36,9 @@ premium ko'rinishda ko'rsatish va ijarachilarga o'z kontentini boshqarish imkoni
 Eslatma (TZ §10): sayt ko'rishlari savdo markaziga haqiqiy tashrif emas, ularni tenglashtirmaymiz.
 
 ## 3. Foydalanuvchilar (personas)
+
+**Asosiy foydalanuvchi — xaridor** (dasturchi qarori, 2026-12-17). Dizayn va bosqichlar ustuvorligi xaridor tajribasidan boshlanadi; ijarachi va admin vositalari undan keyin.
+
 
 | Rol | Kim | Asosiy ehtiyoj |
 |---|---|---|
@@ -70,7 +73,7 @@ Muhimlik **TZ bo'yicha** berilgan. 2026-12-17 da dasturchi qarori: demo **TZ MVP
 | F4 | Har katalog natijasi xaritaga bog'langan ("Xaritada ko'rish") | TZ §3 | Must | Ha |
 | F5 | Do'kon kartochkasi: nom, logo/foto, tavsif, mahsulot turlari, qavat, ish vaqti, telefon, Telegram | V1, V2, TZ §3 | Must | Ha |
 | F6 | Aksiyalar bo'limi: sarlavha, shart, muddat, banner, do'kon (yoki butun markaz); muddati o'tsa avtomatik yashiriladi | V2, TZ §3 | Must | Ha |
-| F7 | Ikki til: o'zbek (lotin) va rus, interfeysda almashtirish | TZ §6 | Must | Ha (ASSUMPTION: kirill interfeysi yo'q, faqat kirill qidiruvi) |
+| F7 | Ikki til: o'zbek (lotin) va rus, interfeysda almashtirish | TZ §6 | Must | Ha (dasturchi qarori 2026-12-17: kirill interfeysi yo'q, faqat kirill qidiruvi) |
 | F8 | Qidiruv o'zbek lotin va kirill yozuvini bir xil topadi | TZ §6 | Must | Ha |
 | F9 | Admin panel: do'konlar, qavatlar, aksiyalar, kontentni CRUD | TZ §3 | Must | Ha |
 | F10 | Rollar: superadmin, kontent-menejer, ijarachi, analitik; ijarachi faqat o'z do'konini o'zgartiradi | TZ §5 | Must | Ha (4 rol) |
@@ -124,17 +127,18 @@ Bu versiyada QILINMAYDI:
 ## 9. Texnik yo'nalish (Faza 3 da to'ldiriladi)
 
 TZ Next.js/React, PostgreSQL, SVG poligonlar, Telegram Bot API (webhook) ni **taklif** qiladi [TZ §6].
-Bu buyruq emas: Faza 2 (Research) da tekshiriladi. Batafsil: `ARCHITECTURE.md`, `decisions.md`.
+Bu buyruq emas: Faza 2 (Research) da tekshirildi. 2026-12-17 da dasturchi tanlovi: **Next.js + Payload CMS**
+(bepul variantlar). Batafsil: `RESEARCH.md`, `ARCHITECTURE.md`, `decisions.md`.
 
 ## 10. Xavf va taxminlar
 
 **Asosiy taxminlar (ASSUMPTION):**
-- A1. "Baraka" — o'ylab topilgan nom; demo: 3 qavat, ~30 do'kon, o'zimiz chizgan SVG reja.
+- A1. "Baraka" — o'ylab topilgan nom (dasturchi tasdiqladi); demo: 3 qavat, ~30 do'kon, o'zimiz chizgan SVG reja.
 - A2. V2 dagi "to'lov moslashgan" = "to'liq moslashgan" (responsive); onlayn to'lov yo'q.
 - A3. Mahsulot va narxlar MVP da yo'q; kartochkada faqat "mahsulot turlari" matni.
 - A4. Bitta Telegram bot, ijarachi uchun alohida rejim (har do'konga alohida bot emas).
 - A5. Aksiya do'konga yoki butun savdo markaziga tegishli bo'lishi mumkin.
-- A6. Interfeys: o'zbek lotin + rus; kirill faqat qidiruvda qo'llab-quvvatlanadi.
+- A6. ~~ASSUMPTION~~ → dasturchi qarori 2026-12-17: interfeys o'zbek lotin + rus; kirill faqat qidiruvda.
 - A7. ~~Demo ko'lam: sayt + admin panel~~ → hal qilindi 2026-12-17: dasturchi TZ MVP ni to'liq tanladi (OPEN_QUESTIONS #13).
 
 **Xavflar:**

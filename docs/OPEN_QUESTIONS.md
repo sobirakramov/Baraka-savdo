@@ -23,6 +23,8 @@
 | 11 | Do'konlar kategoriyalarining to'liq ro'yxati qanday? | buyurtmachi | Erkaklar, ayollar, bolalar kiyimi, oyoq kiyim, kosmetika, aksessuarlar, elektronika, uy-ro'zg'or, oziq-ovqat/kafe, xizmatlar | Filtr va qidiruv | ochiq | |
 | 12 | Kelajakdagi onlayn sotuvda sotuvchi kim: markaz yoki do'kon? (TZ III) | buyurtmachi | Hozir hal qilish shart emas (marketplace MVP da yo'q) | 3-bosqich huquqiy modeli | ochiq | |
 | 13 | 1–2 haftada TZ dagi MVP ning qaysi qismini quramiz? | **dasturchi** | — | TZ MVP jamoa uchun 8–13 hafta; bitta junior hammasini ulgurmaydi | hal qilindi (2026-12-17) | TZ MVP to'liq: barcha 8 modul (AI tavsiyasi "sayt + admin" edi; dasturchi to'liq ko'lamni tanladi). decisions.md ga yozildi |
-| 14 | Kirill/lotin qidiruvi va rus tili MVP dami? | **dasturchi** | Interfeys o'zbek (lotin) + rus; qidiruv lotin va kirillni bir xil topadi (transliteratsiya) | TZ talabi, lekin ish hajmini oshiradi | ochiq | |
+| 14 | Kirill/lotin qidiruvi va rus tili MVP dami? | **dasturchi** | — | TZ talabi, lekin ish hajmini oshiradi | hal qilindi (2026-12-17) | Ha: interfeys o'zbek (lotin) + rus; kirill faqat qidiruvda (transliteratsiya). decisions.md |
 | 15 | Haqiqiy deploy uchun domen va hosting kimniki? (TZ: hammasi buyurtmachiniki) | buyurtmachi | Demo bepul hostingda, o'z akkauntimizda | Portfolio uchun jonli URL kerak | ochiq | |
 | 16 | Shaxsiy ma'lumotlar: telefon/Telegram ID qancha saqlanadi, maxfiylik siyosati kimdan? | buyurtmachi | Xaridordan hech qanday shaxsiy ma'lumot yig'ilmaydi (ro'yxatdan o'tish yo'q) | O'zbekiston qonunchiligi, TZ §7 | ochiq | |
+| 17 | Saytdan asosan kim foydalanadi: xaridor yoki do'kon egasi? | **dasturchi** | — | Dizayn va bosqichlar ustuvorligi | hal qilindi (2026-12-17) | Asosiy foydalanuvchi — xaridor. decisions.md |
+| 18 | Demo savdo markazi nomi? | **dasturchi** | "Baraka" | Brending, matnlar | hal qilindi (2026-12-17) | "Baraka" qoladi |
