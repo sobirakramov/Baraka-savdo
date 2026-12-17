@@ -16,8 +16,9 @@
 - Vitest testi + `.github/workflows/ci.yml`.
 - Test hozir QIZIL: web versiyasi 0.1.0, ildizdagi VERSION esa 0.0.0. Reliz oxirida VERSION=0.1.0 qilinadi (maqsadli qo'riqchi).
 
-## Qolgan (Sobir akkauntlari kerak)
-1. Neon DB yaratish -> `DATABASE_URL` va `PAYLOAD_SECRET` ni `web/.env` (lokal) va Vercel env ga kiritish (chatga yozmaslik).
-2. Birinchi migration: `npx payload migrate:create`, so'ng `migrate`; `/admin` da superadmin yaratish.
-3. Vercel: Root Directory = `web`, deploy, URL ni README ga.
-4. VERSION=0.1.0, CHANGELOG, docs_check.py, tag v0.1.0.
+## Qolgan (2026-12-17 kechki holat)
+- Neon loyihasi yaratilgan (Frankfurt, faqat Postgres). `DATABASE_URL` Sobirda; chatga yozilmaydi.
+- Migratsiyalar `web/src/migrations/` da tayyor; `build` = `payload migrate && next build` (branch claude/stage-2-catalog, 4bc7be5).
+- Kutilmoqda: Sobir Vercel'da import qiladi (Root Directory `web`, branch `claude/stage-2-catalog`, env: DATABASE_URL, PAYLOAD_SECRET), Deploy bosadi, URL yuboradi. Vercel funksiya hududi Frankfurt (fra1) bo'lsin.
+- Lokal migrate/seed/dev kompyuterdagi alohida thread'da (Sobir PC, `Desktop\Baraka-savdo`). Lokal nusxa faqat ko'rish uchun; kod o'zgarishi bulutda.
+- Keyin: `/api/health` ni jonli URL da tekshirish, URL ni README ga yozish, VERSION=0.1.0, CHANGELOG, docs_check.py, tag v0.1.0.
