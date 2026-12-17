@@ -43,5 +43,11 @@
 - **Nega:** Narxlar har oy o'zgaradi va AI xotirasi eskirgan bo'lishi mumkin. Vendor o'z mahsulotini maqtaydi.
 - **Muqobil:** Blog maqolalar — tez, lekin ko'pincha eskirgan.
 - **Tekshiruv savoli:** Supabase bepul loyihasi qachon pauzaga tushadi va bu demo sayt uchun nega muhim?
+## 2026-12-17 — Vertikal bosqichlar (vertical slices) va "kesish chizig'i"
+- **Faza / stage:** Faza 3, `docs/STAGES.md`
+- **Qaror / vaziyat:** MVP 9 bosqichga bo'lindi; har bosqich deploy qilingan, ishlaydigan versiya bilan tugaydi.
+- **Nega:** qatlam bo'yicha qurilsa (avval butun baza, keyin butun API, keyin UI), oxirigacha ko'rsatadigan narsa bo'lmaydi. Vertikal bosqichda har safar foydalanuvchi bosib ko'radigan funksiya qo'shiladi va muddat tugasa ham oxirgi tag topshirsa bo'ladigan sayt.
+- **Muqobil:** qatlam bo'yicha qurish — katta jamoada, API shartnomasi oldindan aniq bo'lsa qulay.
+- **Tekshiruv savoli:** Nega Telegram bot bosqichi xarita bosqichidan keyin keladi?
 - **Holat:** needs review
 
