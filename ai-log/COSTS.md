@@ -13,3 +13,5 @@
 | 2026-12-17 | Claude Code (cloud) / Opus 5.5 | 2 | ~0.5 | unknown | unknown | Research: docs/RESEARCH.md |
 
 **Jami:** ~0.5 soat · unknown token · unknown $
+| 2026-12-17 | Claude Code (cloud) / Sonnet 5.5 | 4 | ~0.5 | unknown | unknown | Stage 3: interaktiv xarita (0.3.0), lokal |
+| 2026-12-17 | Claude Code (cloud) / Sonnet 5.5 | 4 | ~0.6 | unknown | unknown | Stage 4: bosh sahifa va aksiyalar (0.4.0), lokal |

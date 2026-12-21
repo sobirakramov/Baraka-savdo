@@ -11,6 +11,26 @@ Rejected: <alternatives and why not>
 Revisit when: <the condition that would change it>
 -->
 
+## 2026-12-18 — Media storage: Vercel Blob instead of Cloudflare R2 (supersedes the R2 part of the 2026-12-17 stack entry)
+Why: Vercel serverless has no persistent disk, so uploaded images must live elsewhere. Vercel Blob has an official Payload plugin (`@payloadcms/storage-vercel-blob`), is set up in the same Vercel project with one token (`BLOB_READ_WRITE_TOKEN`) and a free Hobby tier, and needs no separate account or card. R2 would need a Cloudflare account, bucket, S3 keys and a public domain.
+Rejected: Cloudflare R2 (more setup, extra account; the original plan); local disk (files vanish on Vercel).
+Revisit when: the Blob free quota is hit or media must be served from our own domain/CDN; then move to R2 via the S3 plugin.
+
+## 2026-12-17 — Floor map: generated demo SVGs, rooms found by `id`, zoom via zoomToElement
+Why: Real plans are not available yet, so a script draws 3 demo floors (12/10/12 rooms) whose `id` equals `units.code`; real plans drawn later only need the same id rule, no code change. The SVG is read on the server and inlined (trusted own file), the client paints classes/roles on `.unit` elements, and react-zoom-pan-pinch `zoomToElement` replaces manual `getBBox` math.
+Rejected: image + hotspots (blurry on zoom); MapLibre/SaaS (overkill for one mall, paid).
+Revisit when: the mall provides a real plan, or navigation (route between shops) is requested.
+
+## 2026-12-17 — Catalog search: normalised `search_text` column, not full-text/Elasticsearch
+Why: 30 stores (a real mall has hundreds). One normalised Latin string per store makes "Обувь", "oyoq kiyim" and "оёқ кийим" match (tested), with no extra service.
+Rejected: Postgres full-text search (needs per-language dictionaries; uz has none), Algolia/Meilisearch (extra paid/hosted service for a small catalogue).
+Revisit when: more than ~2,000 stores or typo-tolerant ("did you mean") search is required.
+
+## 2026-12-17 — Schema changes through migrations (`push: false`), local dev DB is Postgres 16
+Why: Payload's dev auto-push asks interactive questions; in a non-TTY shell it hung silently. Migrations are also what runs on Neon, so dev and production match.
+Rejected: auto push (hangs here, hides schema changes from git).
+Revisit when: never for production; may enable push for throwaway prototypes only.
+
 ## 2026-12-17 — Stack: Next.js + Payload CMS (free tiers)
 Why: Developer accepted the recommendation from the Phase 2 research (docs/RESEARCH.md on the research branch). Next.js gives server rendering for SEO (TZ §6); Payload gives the admin panel, roles and content editing without writing them from scratch.
 Rejected: Other options compared in docs/RESEARCH.md.
@@ -54,3 +74,7 @@ Why: developer approved the Phase 2 recommendation ("hammasiga ha", 2026-12-17).
 Rejected: own admin + Supabase (more code for a 1–2 week deadline, free project pauses after 1 week idle); separate NestJS/Django backend (two deploys, risk of missing the deadline).
 Revisit when: Vercel Hobby fair-use blocks a real commercial launch, or Payload cannot model the tenant moderation flow in Stage 6.
 
+## 2026-12-17 — Promotion expiry is checked inside the query (startsAt <= now < endsAt), not by a cron job or a status field
+Why: a stored "active" flag can be wrong if a job is late; a date filter in the query is always right and needs no scheduler on Vercel Hobby. Verified live: setting `ends_at` to the past dropped the list from 4 to 3 promotions on the next request.
+Rejected: cron that flips a status (extra moving part, can lag); deleting expired promotions (loses history for analytics in Stage 8).
+Revisit when: promotion pages are cached/static (then add revalidation by the nearest `endsAt`), or the list grows so large that the date filter needs a composite index.
